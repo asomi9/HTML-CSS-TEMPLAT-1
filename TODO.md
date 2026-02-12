@@ -1,0 +1,4 @@
+- [ ] Fix the container class spelling from "continer" to "container" in portfolio section
+- [ ] Correct the card div structures: properly close divs, remove stray "]", fix nesting
+- [ ] Fix image paths from "../progact 1/medie/" to "medie/"
+- [ ] Ensure all divs are properly closed in portfolio section
